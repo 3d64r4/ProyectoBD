@@ -1,6 +1,6 @@
 ﻿namespace ProyectoBD
 {
-    partial class Form1
+    partial class FormProductos
     {
         /// <summary>
         ///  Required designer variable.
@@ -38,6 +38,7 @@
             btnBorrar = new Button();
             btnLimpiar = new Button();
             dgvProductos = new DataGridView();
+            btnVerReporte = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvProductos).BeginInit();
             SuspendLayout();
             // 
@@ -93,6 +94,7 @@
             // 
             // txtId
             // 
+            txtId.Enabled = false;
             txtId.Location = new Point(238, 79);
             txtId.Name = "txtId";
             txtId.ReadOnly = true;
@@ -130,7 +132,7 @@
             // btnAgregar
             // 
             btnAgregar.Font = new Font("Arial Narrow", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnAgregar.Location = new Point(676, 48);
+            btnAgregar.Location = new Point(729, 157);
             btnAgregar.Name = "btnAgregar";
             btnAgregar.Size = new Size(185, 32);
             btnAgregar.TabIndex = 10;
@@ -141,7 +143,7 @@
             // btnActualizar
             // 
             btnActualizar.Font = new Font("Arial Narrow", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnActualizar.Location = new Point(676, 103);
+            btnActualizar.Location = new Point(729, 209);
             btnActualizar.Name = "btnActualizar";
             btnActualizar.Size = new Size(185, 32);
             btnActualizar.TabIndex = 11;
@@ -152,7 +154,7 @@
             // btnBorrar
             // 
             btnBorrar.Font = new Font("Arial Narrow", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnBorrar.Location = new Point(676, 164);
+            btnBorrar.Location = new Point(729, 259);
             btnBorrar.Name = "btnBorrar";
             btnBorrar.Size = new Size(185, 32);
             btnBorrar.TabIndex = 12;
@@ -163,9 +165,9 @@
             // btnLimpiar
             // 
             btnLimpiar.Font = new Font("Arial Narrow", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLimpiar.Location = new Point(676, 224);
+            btnLimpiar.Location = new Point(831, 336);
             btnLimpiar.Name = "btnLimpiar";
-            btnLimpiar.Size = new Size(185, 32);
+            btnLimpiar.Size = new Size(93, 73);
             btnLimpiar.TabIndex = 13;
             btnLimpiar.Text = "Limpiar Formulario";
             btnLimpiar.UseVisualStyleBackColor = true;
@@ -184,11 +186,23 @@
             dgvProductos.TabIndex = 14;
             dgvProductos.CellClick += dgvProductos_CellClick;
             // 
-            // Form1
+            // btnVerReporte
+            // 
+            btnVerReporte.Font = new Font("Arial Narrow", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnVerReporte.Location = new Point(831, 413);
+            btnVerReporte.Name = "btnVerReporte";
+            btnVerReporte.Size = new Size(93, 73);
+            btnVerReporte.TabIndex = 15;
+            btnVerReporte.Text = "Ver reporte de Productos";
+            btnVerReporte.UseVisualStyleBackColor = true;
+            btnVerReporte.Click += btnVerReporte_Click;
+            // 
+            // FormProductos
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(955, 514);
+            Controls.Add(btnVerReporte);
             Controls.Add(dgvProductos);
             Controls.Add(btnLimpiar);
             Controls.Add(btnBorrar);
@@ -204,7 +218,7 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
-            Name = "Form1";
+            Name = "FormProductos";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Módulo de Productos";
             Load += Form1_Load;
@@ -230,5 +244,6 @@
         private Button btnBorrar;
         private Button btnLimpiar;
         private DataGridView dgvProductos;
+        private Button btnVerReporte;
     }
 }

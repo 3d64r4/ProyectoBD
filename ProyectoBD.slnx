@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="InstaladorProductos/InstaladorProductos.vdproj" Type="Installer">
+    <Build />
+  </Project>
   <Project Path="ProyectoBD/ProyectoBD.csproj" />
 </Solution>

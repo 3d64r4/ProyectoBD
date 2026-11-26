@@ -11,7 +11,16 @@ namespace ProyectoBD
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+
+            // abrir primero el login
+            FormLogin login = new FormLogin();
+
+            // si le atino abre menu principal, si no le atino no abre nada
+            if (login.ShowDialog() == DialogResult.OK)
+            {
+                Application.Run(new FormPrincipal());
+            }
+
         }
     }
 }

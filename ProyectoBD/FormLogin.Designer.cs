@@ -35,6 +35,8 @@
             txtContrasena = new TextBox();
             btnIngresar = new Button();
             btnSalir = new Button();
+            label4 = new Label();
+            label5 = new Label();
             SuspendLayout();
             // 
             // label1
@@ -107,12 +109,32 @@
             btnSalir.UseVisualStyleBackColor = true;
             btnSalir.Click += btnSalir_Click;
             // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(635, 111);
+            label4.Name = "label4";
+            label4.Size = new Size(134, 15);
+            label4.TabIndex = 7;
+            label4.Text = "Para fines de evaluacion";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Location = new Point(635, 137);
+            label5.Name = "label5";
+            label5.Size = new Size(124, 15);
+            label5.TabIndex = 8;
+            label5.Text = "User: admin Pass: root";
+            // 
             // FormLogin
             // 
             AcceptButton = btnIngresar;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(label5);
+            Controls.Add(label4);
             Controls.Add(btnSalir);
             Controls.Add(btnIngresar);
             Controls.Add(txtContrasena);
@@ -121,6 +143,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "FormLogin";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FormLogin";
             ResumeLayout(false);
             PerformLayout();
@@ -135,5 +158,7 @@
         private TextBox txtContrasena;
         private Button btnIngresar;
         private Button btnSalir;
+        private Label label4;
+        private Label label5;
     }
 }

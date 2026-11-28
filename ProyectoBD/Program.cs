@@ -1,3 +1,5 @@
+//using ProyectoBD.ProyectoBD;
+
 namespace ProyectoBD
 {
     internal static class Program
@@ -8,19 +10,27 @@ namespace ProyectoBD
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
 
-            // abrir primero el login
+            // Crea la base de datos y las tablas si no existen
+            try
+            {
+                Conexion.PrepararBaseDatos();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("No se pudo preparar la base de datos: " + ex.Message);
+                return;
+            }
+
+            // Primero se muestra el login
             FormLogin login = new FormLogin();
 
-            // si le atino abre menu principal, si no le atino no abre nada
+            // Si el usuario entro correctamente, se abre el menu principal
             if (login.ShowDialog() == DialogResult.OK)
             {
                 Application.Run(new FormPrincipal());
             }
-
         }
     }
 }

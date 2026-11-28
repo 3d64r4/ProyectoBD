@@ -3,7 +3,7 @@
 "VSVersion" = "3:800"
 "ProjectType" = "8:{978C614F-708E-4E1A-B201-565925725DBA}"
 "IsWebType" = "8:FALSE"
-"ProjectName" = "8:InstaladorProductos"
+"ProjectName" = "8:InstaladorSistemaVentas"
 "LanguageId" = "3:1033"
 "CodePage" = "3:1252"
 "UILanguageId" = "3:1033"
@@ -16,6 +16,12 @@
         "Entry"
         {
         "MsmKey" = "8:_06E6351483394DD1A8ECCA5703D93FC7"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_1E519463160C4644944C3331B2AFF0B5"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -59,7 +65,7 @@
         "DisplayName" = "8:Release"
         "IsDebugOnly" = "11:FALSE"
         "IsReleaseOnly" = "11:TRUE"
-        "OutputFilename" = "8:Release\\InstaladorProductos.msi"
+        "OutputFilename" = "8:Release\\SistemaVentas.msi"
         "PackageFilesAs" = "3:2"
         "PackageFileSize" = "3:-2147483648"
         "CabType" = "3:1"
@@ -69,6 +75,22 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:Microsoft.SqlServer.SqlLocalDB.15.0"
+                    {
+                    "Name" = "8:SQL Server 2019 Express LocalDB"
+                    "ProductCode" = "8:Microsoft.SqlServer.SqlLocalDB.15.0"
+                    }
+                }
+            }
         }
     }
     "Deployable"
@@ -86,20 +108,30 @@
         {
             "LaunchCondition"
             {
-                "{A06ECF26-33A3-4562-8140-9B0E340D4F24}:_3A08ACD15D6744A6AB32E9536D79258F"
-                {
-                "Name" = "8:.NET Core"
-                "Message" = "8:[VSDNETCOREMSG]"
-                "AllowLaterVersions" = "11:FALSE"
-                "InstallUrl" = "8:https://dotnet.microsoft.com/download/dotnet-core/[NetCoreVerMajorDotMinor]"
-                "IsNETCore" = "11:TRUE"
-                "Architecture" = "2:0"
-                "Runtime" = "2:0"
-                }
             }
         }
         "File"
         {
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1E519463160C4644944C3331B2AFF0B5"
+            {
+            "SourcePath" = "8:..\\ProyectoBD\\Vta.ico"
+            "TargetName" = "8:Vta.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_E9F592F44F27459BA113A2B2F1CCDD3F"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
         }
         "FileType"
         {
@@ -155,20 +187,20 @@
         "Product"
         {
         "Name" = "8:Microsoft Visual Studio"
-        "ProductName" = "8:InstaladorProductos"
-        "ProductCode" = "8:{10E2342A-6015-4362-8F5E-12D35F41195D}"
-        "PackageCode" = "8:{235978FB-4039-46A7-AA13-824B6070B727}"
+        "ProductName" = "8:Sistema de Ventas"
+        "ProductCode" = "8:{7F03C5CF-B396-444A-8D0A-BC7A1EAEE4F0}"
+        "PackageCode" = "8:{4072DEDF-A394-4A70-9B91-E6137E73751D}"
         "UpgradeCode" = "8:{2AFB50FC-213B-4DD4-9EBC-0EC8909C23B3}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
-        "RemovePreviousVersions" = "11:FALSE"
+        "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
-        "InstallAllUsers" = "11:FALSE"
-        "ProductVersion" = "8:1.0.0"
+        "InstallAllUsers" = "11:TRUE"
+        "ProductVersion" = "8:2.1.4"
         "Manufacturer" = "8:UES"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
-        "Title" = "8:InstaladorProductos"
+        "Title" = "8:Instalador Sistema de Ventas"
         "Subject" = "8:"
         "ARPCONTACT" = "8:Edgar A"
         "Keywords" = "8:"
@@ -279,7 +311,7 @@
         {
             "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_9C7794854EDA47C1AE4742D4D3E7B9A6"
             {
-            "Name" = "8:Shortcut to %sPublish Items from ProyectoBD (Active)"
+            "Name" = "8:Sistema de Ventas"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
@@ -288,7 +320,7 @@
             "Target" = "8:_06E6351483394DD1A8ECCA5703D93FC7"
             "Folder" = "8:_19059654BC534762AD318DDD41744B11"
             "WorkingFolder" = "8:_E9F592F44F27459BA113A2B2F1CCDD3F"
-            "Icon" = "8:"
+            "Icon" = "8:_1E519463160C4644944C3331B2AFF0B5"
             "Feature" = "8:"
             }
         }

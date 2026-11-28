@@ -35,6 +35,7 @@
             btnVentas = new Button();
             btnSalir = new Button();
             btnReporteProductos = new Button();
+            reportViewer1 = new Microsoft.Reporting.WinForms.ReportViewer();
             SuspendLayout();
             // 
             // label1
@@ -113,6 +114,14 @@
             btnReporteProductos.UseVisualStyleBackColor = true;
             btnReporteProductos.Click += btnReporteProductos_Click;
             // 
+            // reportViewer1
+            // 
+            reportViewer1.Location = new Point(0, 0);
+            reportViewer1.Name = "ReportViewer";
+            reportViewer1.ServerReport.BearerToken = null;
+            reportViewer1.Size = new Size(396, 246);
+            reportViewer1.TabIndex = 0;
+            // 
             // FormPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -127,6 +136,7 @@
             Controls.Add(label1);
             MaximizeBox = false;
             Name = "FormPrincipal";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "SISTEMA DE VENTAS";
             ResumeLayout(false);
             PerformLayout();
@@ -141,5 +151,6 @@
         private Button btnVentas;
         private Button btnSalir;
         private Button btnReporteProductos;
+        private Microsoft.Reporting.WinForms.ReportViewer reportViewer1;
     }
 }
